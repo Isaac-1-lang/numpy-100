@@ -2,5 +2,6 @@
 __pycache__
 venv
 .idea
-.vscode
 Untitled.ipynb
+config.bat
+node_modules
